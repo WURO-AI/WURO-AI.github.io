@@ -206,3 +206,6 @@ h2 { font-size: clamp(2rem, 4.2vw, 3.75rem); }
   .expand { letter-spacing: .14em; }
   .hero-rule i:nth-child(even) { display: none; }
 }
+
+/* where each project comes from */
+.prow-affil { margin-top: 10px; color: var(--wuro-fog); font-size: 13.5px; line-height: 1.45; }
