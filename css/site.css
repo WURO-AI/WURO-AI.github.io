@@ -209,3 +209,8 @@ h2 { font-size: clamp(2rem, 4.2vw, 3.75rem); }
 
 /* where each project comes from */
 .prow-affil { margin-top: 10px; color: var(--wuro-fog); font-size: 13.5px; line-height: 1.45; }
+
+/* where WURO comes from, and a quiet contact line */
+.footer-from { margin-top: 8px; color: var(--wuro-fog); font-size: var(--wuro-text-small); opacity: .8; }
+.footer-contact { margin-top: 26px; padding-bottom: 6px; color: var(--wuro-fog); font-size: 12px; opacity: .55; }
+.footer-contact a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
